@@ -1,4 +1,4 @@
-# Barbearia Elite — Versão HTML Puro
+# Barbearia Elite 
 
 Sistema de agendamento feito com HTML + CSS + JavaScript e Supabase. Sem instalação.
 
