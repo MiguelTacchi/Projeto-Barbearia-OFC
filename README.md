@@ -24,7 +24,7 @@ Na tela de login:
 
 ## Credenciais padrão do Supabase
 
-Já estão configuradas no arquivo `js/config.js`. Os colegas não precisam mudar nada.
+Já estão configuradas no arquivo `js/config.js`. não precisa mudar nada.
 
 ## Estrutura
 
